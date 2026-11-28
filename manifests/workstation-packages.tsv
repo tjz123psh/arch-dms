@@ -33,7 +33,7 @@ cups-pk-helper	pacman	extra	pacman	desktop-shared	package-only	install	current-e
 dbx-bin	aur	aur	aur-build	development-toolchain	package-only	install	current-explicit	Open-source, lightweight, cross-platform database client
 devtools	pacman	extra	pacman	build-foundation	package-only	install	confirmed-desired	Official Arch clean-chroot tooling for isolated fixed AUR package builds
 dux-gop	pacman	extra	pacman	desktop-shared	config-backed	install	current-explicit	System monitoring CLI + REST API (dgop)
-dux-shell	pacman	extra	pacman	dux-shell	package-only	install	confirmed-desired	Dux Shell (DMS) Quickshell desktop shell for Niri
+dux-shell	pacman	extra	pacman	dms-shell	package-only	install	confirmed-desired	Dux Shell (DMS) Quickshell desktop shell for Niri
 docker	pacman	extra	pacman	container-tools	package-only	install	current-explicit	Pack, ship and run any application as a lightweight container
 docker-compose	pacman	extra	pacman	container-tools	package-only	install	current-explicit	Fast, isolated development environments using Docker
 dosfstools	pacman	core	pacman	base-tools	package-only	install	confirmed-desired	DOS filesystem utilities
