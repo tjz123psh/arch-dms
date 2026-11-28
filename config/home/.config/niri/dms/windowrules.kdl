@@ -1,4 +1,4 @@
-// DMS Window Rules - Managed by DankMaterialShell
+// Dux Shell window rules - managed by dux-shell
 // Do not edit manually - changes may be overwritten
 
 // @id=dms_rule_0 @name=
@@ -92,7 +92,7 @@ window-rule {
 // @id=dms_rule_11 @name=
 window-rule {
     match app-id="org.quickshell$"
-    match app-id="com.danklinux.dms$"
+    match app-id="dev.duxlabs.shell$"
     open-floating true
 }
 
@@ -113,6 +113,6 @@ window-rule {
 
 // @id=dms-floating-windows @name=DMS Floating Windows
 window-rule {
-    match app-id="^com.danklinux.dms$"
+    match app-id="^dev.duxlabs.shell$"
     open-floating true
 }

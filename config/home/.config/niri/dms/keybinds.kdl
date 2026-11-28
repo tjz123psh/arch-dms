@@ -42,7 +42,7 @@ binds {
     // Super+V: 打开/关闭剪贴板管理器
     Mod+V hotkey-overlay-title="剪贴板" { spawn "dms" "ipc" "call" "clipboard" "toggle"; }
     // Super+Y: 浏览/更换壁纸
-    Mod+Y hotkey-overlay-title="更换壁纸" { spawn "dms" "ipc" "call" "dankdash" "wallpaper"; }
+    Mod+Y hotkey-overlay-title="更换壁纸" { spawn "dms" "ipc" "call" "dash" "toggle" "wallpaper"; }
     // Super+X: 打开电源菜单（关机/重启/休眠等）
     Super+X hotkey-overlay-title="电源菜单" { spawn "dms" "ipc" "call" "powermenu" "toggle"; }
     // Super+E: 打开文件管理器（Nautilus）

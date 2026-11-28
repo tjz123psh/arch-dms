@@ -9,7 +9,7 @@
   "dankmaintenance": {
     "enabled": true,
     "lastChip": 1,
-    "backgroundImage": "file:///home/pang/.config/DankMaterialShell/plugins/dankmaintenance/bg-winter.png"
+    "backgroundImage": "file:///home/pang/.config/dms/plugins/dankmaintenance/bg-winter.png"
   },
   "screenRecorderYS": {
     "enabled": true,

@@ -11,7 +11,7 @@ PluginComponent {
     layerNamespacePlugin: "dankmaintenance"
 
     // 收集器绝对路径（插件目录固定不变）
-    readonly property string collectorPath: "/home/pang/.config/DankMaterialShell/plugins/dankmaintenance/collect-status"
+    readonly property string collectorPath: "/home/pang/.config/dms/plugins/dankmaintenance/collect-status"
 
     // ---- 设置 ----
     property int pollInterval: (pluginData.pollInterval || 300) * 1000
@@ -197,7 +197,7 @@ PluginComponent {
             if (!/^[a-zA-Z][a-zA-Z0-9+.-]*:\/\//.test(p)) p = "file://" + p
             return p
         }
-        return "file:///home/pang/.config/DankMaterialShell/plugins/dankmaintenance/bg-winter.png"
+        return "file:///home/pang/.config/dms/plugins/dankmaintenance/bg-winter.png"
     }
 
     // 全空健康态：所有胶囊指标都处于正常区间（无 warn/err），用于 KPI 面板的「一切正常 ✓」轻量呈现
@@ -896,7 +896,7 @@ id: bgImg
                              if (bgImg.status === Image.Error) {
                                  if (bgImg.fallbackActive) return
                                  bgImg.fallbackActive = true
-                                 bgImg.source = "file:///home/pang/.config/DankMaterialShell/plugins/dankmaintenance/bg-winter.png"
+                                 bgImg.source = "file:///home/pang/.config/dms/plugins/dankmaintenance/bg-winter.png"
                              } else if (bgImg.status === Image.Ready) {
                                  bgImg.fallbackActive = false
                              }

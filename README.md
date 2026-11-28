@@ -1,7 +1,7 @@
 # arch-dms
 
 面向 ASUS AMD + NVIDIA 工作站的 Arch 恢复工具：手工装好基础系统后，一条命令恢复
-DMS（DankMaterialShell）+ Niri、软件包、AUR、个人配置与系统服务。只维护 DMS 桌面。
+Dux Shell（DMS，原 DankMaterialShell）+ Niri、软件包、AUR、个人配置与系统服务。只维护 DMS 桌面。
 
 ## 前置
 

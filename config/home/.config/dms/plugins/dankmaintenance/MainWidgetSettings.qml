@@ -215,8 +215,8 @@ ToggleSetting {
         settingKey: "backgroundImage"
         label: "弹窗背景图路径"
         description: "填写图片绝对路径（如 file:///home/user/图片/bg.png 或 /home/user/图片/bg.png）。留空使用默认冬日雪景图。加载失败会自动回退默认图。"
-        placeholder: "file:///home/pang/.config/DankMaterialShell/plugins/dankmaintenance/bg-winter.png"
-        defaultValue: "file:///home/pang/.config/DankMaterialShell/plugins/dankmaintenance/bg-winter.png"
+        placeholder: "file:///home/pang/.config/dms/plugins/dankmaintenance/bg-winter.png"
+        defaultValue: "file:///home/pang/.config/dms/plugins/dankmaintenance/bg-winter.png"
     }
 
     DankButton {

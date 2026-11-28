@@ -6,7 +6,7 @@ QtObject {
     function check(done) {
         Proc.runCommand("dankmaintenance.startup", [
             "bash", "-c",
-            "test -x /home/pang/.config/DankMaterialShell/plugins/dankmaintenance/collect-status && "
+            "test -x /home/pang/.config/dms/plugins/dankmaintenance/collect-status && "
             + "test -d /home/pang/.cache/checkallupdates && "
             + "test -r /.snapshots && test -r /home/.snapshots"
         ], (stdout, exitCode) => {
