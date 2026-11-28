@@ -23,7 +23,8 @@
 - `module` 用现有分类（`cli-tools` / `desktop-shared` / `audio` / `fonts` …）；
   没有合适的就新建一个，`lib/common.sh` 的 `module_selected()` 不认识的名字默认全装。
 - 驱动类包用 `graphics-amd` / `graphics-nvidia` / `hardware-tools` / `asus-hardware`
-  模块：02 步会跳过这些模块，`steps/03-drivers.sh` 按机型安装它们。
+  模块：02 步会跳过这些模块，由 `steps/03-drivers.sh` 按模块整组安装（不检测机型；
+  `graphics-*` / `asus-hardware` 失败即中止，`hardware-tools` 只告警）。
 - 行顺序是追加式的，不要求字母序；已有行的列不要改含义。
 - 该文件头部的注释里写着当前行数，增删行后顺手更新。
 
@@ -40,8 +41,9 @@
 
 ## 三、加一条配置映射
 
-1. 文件放进 `config/home/...`（部署到目标用户 HOME）或 `config/etc/...`
-   （`/etc` 下，06 步直装、不走映射）。
+1. 文件放进 `config/home/...`（部署到目标用户 HOME，走映射表）或 `config/etc/...`
+   （`/etc` 下，不进映射表，由用到它的步骤直接 `install`——greetd、paru.conf、GRUB 主题、
+   fix-x11 服务都在 07 步）。
 2. `manifests/config-mappings.tsv` 加一行（Tab 分隔，5 列）：
 
 ```
