@@ -223,5 +223,5 @@ wps-office-mui-zh-cn	aur	aur	aur-build	daily-apps	package-only	install	current-e
 ttf-wps-fonts	aur	aur	aur-build	fonts	package-only	install	current-explicit	Fonts shipped with WPS Office
 linux-lts	pacman	core	verify-only	base-preconditions	manual-precondition	verify	current-explicit	The LTS Linux kernel and modules
 linux-zen	pacman	extra	verify-only	base-preconditions	manual-precondition	verify	current-explicit	The Linux ZEN kernel and modules
-linux-lts-headers	pacman	extra	verify-only	base-preconditions	manual-precondition	verify	current-explicit	Headers and scripts for building modules for the LTS Linux kernel
+linux-lts-headers	pacman	core	verify-only	base-preconditions	manual-precondition	verify	current-explicit	Headers and scripts for building modules for the LTS Linux kernel
 linux-zen-headers	pacman	extra	verify-only	base-preconditions	manual-precondition	verify	current-explicit	Headers and scripts for building modules for the Linux ZEN kernel
